@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ralpengyu"
+description = "Ralpengyu"
+version = "0.1.0"
+readme = "README.rst"
+keywords = [
+  "Translation", "Internationalization", "Localization"
+]
+license = "ISC"
+license-files = ["LICENSE.txt"]
+authors = [{name = "William Kappler", email = "WilliamKappler@gmail.com"}]
+classifiers = [
+  "Development Status :: 4 - Beta",
+  "Programming Language :: Python :: Implementation :: CPython",
+  "Programming Language :: Python :: 3 :: Only",
+  "Intended Audience :: Developers",
+  "Topic :: Software Development :: Internationalization",
+  "Topic :: Software Development :: Localization",
+  "Topic :: Text Processing",
+  "Topic :: Text Processing :: General",
+  "Topic :: Text Processing :: Linguistic",
+  "Topic :: Utilities",
+]
+
+[project.urls]
+Github = "https://github.com/WilliamKappler/ralpengyu"
+
+[tool.setuptools.package-data]
+ralpengyu = ["ralpengyu.fallbacks"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
