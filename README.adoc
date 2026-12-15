@@ -186,7 +186,7 @@ Don't feed dynamic, joined strings into the translator if possible. For instance
 
 In more complex situations, you translate the string with placeholders, then translate the components separately as needed. For example:
 
-[source,json]
+[source,python]
 ----
 message = _( "Thank you, {username}! You have submitted your payment of {amount} {currency}!" )
 message = message.format(username=username, amount=amount, currency=currency )
